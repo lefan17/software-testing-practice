@@ -1,0 +1,16 @@
+[project]
+name = "software-testing-practice"
+version = "0.1.0"
+description = "软件测试实践：契约驱动的接口自动化测试 + 用例设计 + 测试报告 + SQL 数据校验"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = [
+  "flask>=3.0",
+  "pytest>=8.0",
+  "requests>=2.32",
+  "pytest-html>=4.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
